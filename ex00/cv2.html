@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV | Nome do Membro 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">← Início</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#sobre" class="nav-link active">Sobre</a></li>
+                <li><a href="#experiencia" class="nav-link">Experiência & Skills</a></li>
+                <li><a href="#contactos" class="nav-link">Contactos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="cv-main">
+        <!-- Parte 1: Foto, Nome e Cargo -->
+        <section id="sobre" class="section hero-section">
+            <img src="https://ui-avatars.com/api/?name=Membro+2&background=2563eb&color=fff&size=240" alt="Foto de perfil" class="avatar">
+            <h1>Nome do Membro 2</h1>
+            <p class="job-title">Web Developer</p>
+            <p class="bio">Focado em front-end, design intuitivo e performance. Gosto de transformar ideias em experiências digitais simples e eficazes.</p>
+        </section>
+
+        <!-- Parte 2: Experiência Profissional e Competências -->
+        <section id="experiencia" class="section">
+            <h2 class="section-title">Experiência & Competências</h2>
+            
+            <div class="grid-two">
+                <div class="box">
+                    <h3>Experiência Profissional</h3>
+                    <div class="timeline-item">
+                        <h4>Front-end Developer — Agência Criativa</h4>
+                        <span class="date">2025 – Presente</span>
+                        <p>Implementação de layouts modernos, acessíveis e otimizados para dispositivos móveis.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>Projeto Académico — Discovery Piscine</h4>
+                        <span class="date">2026</span>
+                        <p>Construção de páginas web e mini-projetos colaborativos durante uma semana intensiva.</p>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <h3>Competências Técnicas</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3 / Flexbox & Grid</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Bootstrap</span>
+                        <span class="skill-tag">Shell / Terminal</span>
+                        <span class="skill-tag">Trabalho em Equipa</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Parte 3: Contactos -->
+        <section id="contactos" class="section contact-section">
+            <h2 class="section-title">Contactos</h2>
+            <p>Queres saber mais sobre o meu trabalho? Encontra-me nas plataformas abaixo.</p>
+            <div class="contact-links">
+                <a href="mailto:membro2@email.com" class="contact-btn">Email</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-btn">LinkedIn</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-btn">GitHub</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

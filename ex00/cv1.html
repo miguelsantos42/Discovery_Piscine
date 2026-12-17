@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV | Nome do Membro 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">← Início</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#sobre" class="nav-link active">Sobre</a></li>
+                <li><a href="#experiencia" class="nav-link">Experiência & Skills</a></li>
+                <li><a href="#contactos" class="nav-link">Contactos</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="cv-main">
+        <!-- Parte 1: Foto, Nome e Cargo -->
+        <section id="sobre" class="section hero-section">
+            <img src="https://ui-avatars.com/api/?name=Membro+1&background=0f172a&color=fff&size=240" alt="Foto de perfil" class="avatar">
+            <h1>Nome do Membro 1</h1>
+            <p class="job-title">Software Engineer</p>
+            <p class="bio">Breve descrição profissional. Apaixonado por desenvolvimento web, resolução de problemas e construção de aplicações limpas e funcionais.</p>
+        </section>
+
+        <!-- Parte 2: Experiência Profissional e Competências -->
+        <section id="experiencia" class="section">
+            <h2 class="section-title">Experiência & Competências</h2>
+            
+            <div class="grid-two">
+                <div class="box">
+                    <h3>Experiência Profissional</h3>
+                    <div class="timeline-item">
+                        <h4>Software Engineer — Empresa Exemplo</h4>
+                        <span class="date">2025 – Presente</span>
+                        <p>Desenvolvimento de interfaces web responsivas, testes automatizados e manutenção de código.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>Estágio em Web Development — Startup XYZ</h4>
+                        <span class="date">2024 – 2025</span>
+                        <p>Criação de landing pages em HTML, CSS e JavaScript e colaboração em equipa ágil.</p>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <h3>Competências Técnicas</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3 / Responsive Design</span>
+                        <span class="skill-tag">JavaScript (ES6+)</span>
+                        <span class="skill-tag">Git & GitHub</span>
+                        <span class="skill-tag">UI/UX Basics</span>
+                        <span class="skill-tag">Resolução de Problemas</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Parte 3: Contactos -->
+        <section id="contactos" class="section contact-section">
+            <h2 class="section-title">Contactos</h2>
+            <p>Interessado em colaborar ou falar sobre um projeto? Entra em contacto através dos links abaixo.</p>
+            <div class="contact-links">
+                <a href="mailto:membro1@email.com" class="contact-btn">Email</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-btn">LinkedIn</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-btn">GitHub</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
