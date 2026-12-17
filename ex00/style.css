@@ -338,3 +338,23 @@ html {
 .cv-miguel .section-title {
     margin-bottom: 1.5rem;
 }
+
+.cv-main .section {
+    padding: 2rem 1.5rem;
+}
+
+.cv-main .hero-section {
+    min-height: auto;
+    padding-top: 2.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.cv-main .avatar {
+    width: 130px;
+    height: 130px;
+    margin-bottom: 1rem;
+}
+
+.cv-main .section-title {
+    margin-bottom: 1.5rem;
+}
