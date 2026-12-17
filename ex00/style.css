@@ -318,3 +318,23 @@ html {
         display: flex;
     }
 }
+
+.cv-miguel .section {
+    padding: 2rem 1.5rem;
+}
+
+.cv-miguel .hero-section {
+    min-height: auto;
+    padding-top: 2.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.cv-miguel .avatar {
+    width: 130px;
+    height: 130px;
+    margin-bottom: 1rem;
+}
+
+.cv-miguel .section-title {
+    margin-bottom: 1.5rem;
+}
