@@ -358,3 +358,51 @@ html {
 .cv-main .section-title {
     margin-bottom: 1.5rem;
 }
+
+/* --- Fundo com a sede da CGD --- */
+
+body {
+    min-height: 100vh;
+    background-image:
+        linear-gradient(
+            rgba(248, 250, 252, 0.72),
+            rgba(248, 250, 252, 0.72)
+        ),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeCM6C_G0mFVSJgCpeUqVhjLJDko85PhkizE7fOP2INg&s=10");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Barra de navegação semitransparente */
+
+.navbar {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+}
+
+/* Cartões dos currículos */
+
+.cv-main .section {
+    background: rgba(255, 255, 255, 0.50);
+    border: 1px solid rgba(255, 255, 255, 0.70);
+    border-radius: 16px;
+    width: calc(100% - 2rem);
+    margin: 1rem auto;
+}
+
+/* Cartões de experiência e competências */
+
+.box {
+    background: rgba(255, 255, 255, 0.70);
+    backdrop-filter: blur(4px);
+}
+
+/* Cartões da página inicial */
+
+.profile-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(4px);
+}
